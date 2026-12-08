@@ -14,12 +14,12 @@ x install libsql
 
 ## Code insight
 
-Total: **1,004,075** lines of code across **1170** files in the top 5 languages.
+Total: **1,004,621** lines of code across **1171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 760,278 | 251,533 | 67,792 | 524 |
-| Rust | 99,091 | 3,291 | 11,994 | 389 |
+| Rust | 99,627 | 3,319 | 12,070 | 390 |
 | CHeader | 25,714 | 48,633 | 4,737 | 148 |
 | Autoconf | 24,064 | 1,883 | 1,336 | 14 |
 | Tcl | 22,915 | 4,039 | 2,529 | 95 |
@@ -33,27 +33,27 @@ Total: **1,004,075** lines of code across **1170** files in the top 5 languages.
 ## Release
 
 - **Latest**: `libsql-server-v0.24.32` (2025-02-14)
-- **Last commit**: 2026-11-07
+- **Last commit**: 2026-12-07
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 17,492 · **Forks**: 576 · **Open issues**: 663 · **Contributors**: 111
+- **Stars**: 17,522 · **Forks**: 580 · **Open issues**: 668 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 1338 · **Open PRs**: 83 · **Closed issues**: 231 · **Open issues**: 432 · **Commits**: 33691
+- **Releases**: 55 · **Merged PRs**: 1341 · **Open PRs**: 86 · **Closed issues**: 231 · **Open issues**: 437 · **Commits**: 33701
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for libsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:25:12Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:12:15Z._
