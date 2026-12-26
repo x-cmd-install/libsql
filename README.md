@@ -38,22 +38,22 @@ Total: **1,004,622** lines of code across **1171** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 17,497 · **Forks**: 590 · **Open issues**: 673 · **Contributors**: 113
+- **Stars**: 17,506 · **Forks**: 590 · **Open issues**: 673 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 1342 · **Open PRs**: 92 · **Closed issues**: 231 · **Open issues**: 442 · **Commits**: 33704
+- **Releases**: 55 · **Merged PRs**: 1342 · **Open PRs**: 91 · **Closed issues**: 231 · **Open issues**: 442 · **Commits**: 33704
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for libsql lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:53:53Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:47:45Z._
