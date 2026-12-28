@@ -50,3 +50,27 @@
     - MIT
   categories:
     - databases
+- repo: vaur
+  srcname: libsql
+  binname: libsql
+  visiblename: libsql
+  version: 0.24.32
+  origversion: 0.24.32-2
+  status: newest
+  summary: Fork of SQLite that is both Open Source, and Open Contributions
+  maintainers:
+    - envolution@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: libsql-server-bin
+  binname: libsql-server-bin
+  visiblename: libsql-server-bin
+  version: 0.24.32
+  origversion: 0.24.32-1
+  status: newest
+  summary: libSQL is a fork of SQLite for modern applications
+  maintainers:
+    - tee@aur
+  licenses:
+    - MIT
